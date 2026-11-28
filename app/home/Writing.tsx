@@ -43,9 +43,9 @@ const Writing: React.FC = () => {
     <Section index="08" label="Writing" id="writing">
       <Reveal>
         <p className="mb-8 max-w-xl text-xl sm:text-2xl font-medium leading-snug tracking-tight">
-          Articles I&apos;ve published on{" "}
-          <span className="ink-soft">GeeksforGeeks</span> — maths, aptitude and
-          puzzles — plus a few essays of my own.
+          Articles I&apos;ve published —{" "}
+          <span className="ink-soft">maths, aptitude and puzzles</span> — plus a
+          few essays of my own.
         </p>
       </Reveal>
 

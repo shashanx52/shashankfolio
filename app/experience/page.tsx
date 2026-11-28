@@ -10,7 +10,7 @@ import Volunteer from './volunteer';
 export const metadata: Metadata = {
   title: 'Experience',
   description:
-    'Shashank Jha — Product Analyst at Times Internet (The Economic Times), previously AI & Product Intern. Full professional and volunteering history.',
+    'Shashank Jha — Product Analyst, previously AI & Product Intern. Full professional and volunteering history.',
   alternates: { canonical: '/experience' },
 };
 

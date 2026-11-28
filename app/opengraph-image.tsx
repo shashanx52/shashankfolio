@@ -10,7 +10,7 @@ import { ImageResponse } from "next/og";
   (no grid), no external stylesheets, every element needs an explicit display.
 */
 
-export const alt = "Shashank Jha — Product Analyst at Times Internet";
+export const alt = "Shashank Jha — Product Analyst";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -41,7 +41,7 @@ export default function OpengraphImage() {
             Product Analyst
           </div>
           <div style={{ display: "flex", fontSize: 34, marginTop: 10, opacity: 0.6 }}>
-            Times Internet · The Economic Times
+            Product &amp; Marketing Analytics
           </div>
         </div>
 

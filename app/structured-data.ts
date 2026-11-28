@@ -31,18 +31,11 @@ const person = {
   name: "Shashank Jha",
   alternateName: ["shashanx", "shashanx52", "Shashank"],
   description:
-    "Shashank Jha is a Product Analyst at Times Internet (The Economic Times) in Noida, India, working on product and marketing analytics with BigQuery, SQL, Python, Google Ads and Meta Ads.",
+    "Shashank Jha is a Product Analyst in Noida, India, working on product and marketing analytics with BigQuery, SQL, Python, Google Ads and Meta Ads.",
   url: SITE,
   mainEntityOfPage: { "@id": WEBSITE_ID },
-  image: { "@type": "ImageObject", url: `${SITE}/shashank.jpg`, width: 960, height: 1280 },
   jobTitle: "Product Analyst",
   email: "mailto:shashankjha.0052@gmail.com",
-  worksFor: {
-    "@type": "Organization",
-    name: "Times Internet",
-    alternateName: "The Economic Times",
-    url: "https://timesinternet.in",
-  },
   alumniOf: {
     "@type": "CollegeOrUniversity",
     name: "Bharati Vidyapeeth's College of Engineering, GGSIPU",
@@ -74,7 +67,7 @@ const website = {
   url: SITE,
   name: "Shashank Jha",
   description:
-    "Portfolio of Shashank Jha — Product Analyst at Times Internet (The Economic Times).",
+    "Portfolio of Shashank Jha — Product Analyst.",
   inLanguage: "en-IN",
   publisher: { "@id": PERSON_ID },
 };

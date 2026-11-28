@@ -76,7 +76,7 @@ const Hero: React.FC = () => {
             <span className="ink-soft">
               clean systems, useful dashboards, and automation that quietly handles the boring work.
             </span>{" "}
-            Currently a Product Analyst at The Economic Times.
+            Currently a Product Analyst at a leading media &amp; news group.
           </motion.p>
         </div>
       </div>

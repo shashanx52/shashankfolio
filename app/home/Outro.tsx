@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import Link from "next/link";
 import Reveal from "../components/Reveal";
 import LocalTime from "../components/LocalTime";
 
@@ -68,9 +67,9 @@ const Outro: React.FC = () => {
 
       <div className="mt-14 flex flex-wrap items-center justify-between gap-3">
         <span className="label">Noida, IN&nbsp;·&nbsp;<LocalTime /></span>
-        <Link href="/Shashank_Jha_Resume.pdf" download="Shashank_Jha_Resume.pdf" className="label link-underline">
-          Download CV ↓
-        </Link>
+        <a href="mailto:shashankjha.0052@gmail.com?subject=CV%20request" className="label link-underline">
+          Request CV by email ↗
+        </a>
       </div>
     </section>
   );
