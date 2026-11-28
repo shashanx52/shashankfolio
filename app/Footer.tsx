@@ -29,7 +29,7 @@ const Footer = () => {
               Shashank Jha<span className="ink-accent">.</span>
             </p>
             <p className="mt-2 max-w-sm text-base ink-soft">
-              Product Analyst at Times Internet — The Economic Times. Open to
+              Product Analyst at a leading Indian media &amp; news group. Open to
               analytics roles and hard data problems.
             </p>
           </div>

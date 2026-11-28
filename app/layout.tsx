@@ -19,14 +19,14 @@ const geistMono = Geist_Mono({
 
 const SITE = "https://shashanx.in";
 const DESCRIPTION =
-  "Shashank Jha — Product Analyst at Times Internet (The Economic Times). Product and marketing analytics with BigQuery, SQL, Python, Google Ads and Meta Ads.";
+  "Shashank Jha — Product Analyst. Product and marketing analytics with BigQuery, SQL, Python, Google Ads and Meta Ads.";
 
 export const metadata: Metadata = {
   /* Without metadataBase, every relative OG/canonical URL resolves against
      localhost in production and link previews break. */
   metadataBase: new URL(SITE),
   title: {
-    default: "Shashank Jha — Product Analyst at The Economic Times",
+    default: "Shashank Jha — Product Analyst",
     template: "%s — Shashank Jha",
   },
   description: DESCRIPTION,
@@ -47,8 +47,6 @@ export const metadata: Metadata = {
     "Looker",
     "Google Ads",
     "Meta Ads",
-    "Times Internet",
-    "The Economic Times",
   ],
   alternates: { canonical: "/" },
   openGraph: {

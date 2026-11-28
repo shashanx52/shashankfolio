@@ -5,7 +5,7 @@ import Section from "./Section";
 
 const facts = [
   { k: "Role", v: "Product Analyst" },
-  { k: "Currently", v: "The Economic Times (Times Internet)" },
+  { k: "Currently", v: "Product Analyst, media & news group" },
   { k: "Discipline", v: "Product & Marketing Analytics" },
   { k: "Core stack", v: "BigQuery · SQL · Python" },
   { k: "Marketing", v: "Google Ads · Meta Ads · ROAS" },

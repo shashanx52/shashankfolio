@@ -18,7 +18,7 @@ const experiences: Experience[] = [
   {
     date: "Jan 2026 — Present",
     title: "Product Analyst",
-    company: "Times Internet — The Economic Times",
+    company: "A leading indian media & news group",
     location: "Noida · On-site",
     note: "Previously AI & Product Intern",
     current: true,
@@ -29,16 +29,16 @@ const experiences: Experience[] = [
   {
     date: "Oct 2025 — Jan 2026",
     title: "Technical Engineer Intern",
-    company: "GeeksforGeeks",
+    company: "An ed-tech & developer-content platform",
     location: "Noida · On-site",
     description:
-      "Built automation tools to generate content and Instagram posts using Python and GenAI, and integrated Claude and GPT into the GeeksforGeeks Write Platform for automated text generation, grammar correction and content suggestions.",
+      "Built automation tools to generate content and Instagram posts using Python and GenAI, and integrated Claude and GPT into the company's writing platform for automated text generation, grammar correction and content suggestions.",
     tech: "Python · GenAI · Claude · GPT · Automation",
   },
   {
     date: "Jun 2025 — Aug 2025",
     title: "Research & Development Intern",
-    company: "ISRA India",
+    company: "A research organisation",
     location: "Delhi · Hybrid",
     description:
       "Contributed to applied research and development work during a hybrid internship, supporting prototyping and analysis.",
@@ -47,7 +47,7 @@ const experiences: Experience[] = [
   {
     date: "Mar 2024 — Oct 2025",
     title: "Freelancer — Data Research",
-    company: "RWS Group",
+    company: "A global language & data services company",
     location: "Remote · Part-time",
     description:
       "Part-time data and market-research work over ~1.5 years, supporting research datasets, annotation and quality across projects.",
@@ -56,7 +56,7 @@ const experiences: Experience[] = [
   {
     date: "Jul 2024 — Sep 2024",
     title: "Web Development Intern",
-    company: "Anyboli",
+    company: "An early-stage startup",
     location: "Gurugram · Remote",
     description:
       "Built and maintained web features as a remote development intern, working across the front-end stack.",
@@ -65,7 +65,7 @@ const experiences: Experience[] = [
   {
     date: "Jun 2024 — Jul 2024",
     title: "Growth Consultant Intern",
-    company: "Unacademy",
+    company: "A large ed-tech company",
     location: "Delhi · Hybrid",
     description:
       "Gathered and analysed data using Python and web-scraping to enhance prediction models, ran performance testing on data systems, and contributed to sentiment analysis and team-leadership work.",
@@ -85,7 +85,7 @@ export default function Professional() {
 
       <div className="mt-12">
         {experiences.map((exp, i) => (
-          <Reveal key={exp.company} delay={i * 0.06}>
+          <Reveal key={exp.date} delay={i * 0.06}>
             <article className="grid grid-cols-1 gap-3 border-t hairline py-9 sm:grid-cols-12 sm:gap-6">
               <div className="mono flex items-baseline gap-2 text-sm ink-soft sm:col-span-3 sm:flex-col sm:gap-1">
                 <span>{exp.date}</span>

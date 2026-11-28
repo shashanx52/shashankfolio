@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import Image from "next/image";
 import Reveal from "../components/Reveal";
 import Section from "./Section";
 
@@ -17,7 +16,7 @@ const About: React.FC = () => {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-2xl text-base leading-relaxed ink-soft">
-              I&apos;m a Product Analyst at Times Internet (The Economic Times) — where I
+              I&apos;m a Product Analyst at a leading Indian media & news group — where I
               started as an AI &amp; Product Intern — running performance analysis on Google
               Ads and Meta Ads, and building the pipelines and dashboards that turn spend,
               ROAS and creative data into clear
@@ -31,16 +30,7 @@ const About: React.FC = () => {
         <div className="sm:col-span-1">
           <Reveal delay={0.15}>
             <div className="flex flex-col items-center sm:items-start">
-              <div className="group relative aspect-[4/5] w-full max-w-[240px] overflow-hidden border hairline sm:max-w-none">
-                <Image
-                  src="/shashank.jpg"
-                  alt="Shashank Jha"
-                  fill
-                  sizes="(max-width: 640px) 240px, 320px"
-                  className="object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
-                />
-              </div>
-              <div className="mt-4 flex flex-col gap-1 text-center sm:text-left">
+              <div className="flex flex-col gap-1 text-center sm:text-left">
                 <a href="mailto:shashankjha.0052@gmail.com" className="mono text-sm link-underline">
                   shashankjha.0052@gmail.com
                 </a>
